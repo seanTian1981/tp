@@ -1,0 +1,96 @@
+尚鹤翔自动点赞工具 - 启动说明
+=====================================
+
+一、安装依赖
+-----------
+
+1. 安装Python依赖包：
+   pip install -r requirements.txt
+
+2. 安装Tesseract OCR：
+
+   Ubuntu/Debian系统：
+   sudo apt-get install tesseract-ocr tesseract-ocr-chi-sim
+
+   macOS系统：
+   brew install tesseract tesseract-lang
+
+   Windows系统：
+   下载地址：https://github.com/UB-Mannheim/tesseract/wiki
+   安装后记住路径（如：C:\Program Files\Tesseract-OCR\tesseract.exe）
+
+3. 安装Chrome浏览器（如果未安装）
+   下载地址：https://www.google.com/chrome/
+
+二、环境检查
+-----------
+
+运行环境检查脚本：
+python setup_check.py
+
+确保所有检查项都显示"✓ 通过"。
+
+三、启动程序
+-----------
+
+命令：python main.py
+
+四、操作步骤
+-----------
+
+1. 点击"启动浏览器"按钮
+   - 浏览器将自动打开并访问目标网页
+
+2. 首次使用可能需要手动登录
+
+3. 点击"执行点赞"按钮
+   - 程序会自动查找"尚鹤翔"
+   - 自动点击点赞按钮
+   - 如果遇到验证码，会自动识别并填写
+
+4. 观察日志区域查看操作结果
+
+5. 完成后点击"关闭浏览器"
+
+五、配置说明
+-----------
+
+在程序界面中可以配置：
+- 目标网址：默认为 https://program.hljtv.com/my/gdljtp
+- 目标姓名：默认为"尚鹤翔"
+- 最大重试次数：默认3次
+- 等待时间：默认2秒
+- Tesseract路径：如果不在系统PATH中，点击"浏览"选择
+- 无头模式：勾选后浏览器在后台运行
+
+六、常见问题
+-----------
+
+1. 验证码识别失败怎么办？
+   → 可以手动输入验证码，然后继续操作
+
+2. 找不到"尚鹤翔"怎么办？
+   → 增加等待时间和重试次数
+   → 确保页面已完全加载
+
+3. Tesseract路径问题？
+   → 在界面中点击"浏览"选择Tesseract可执行文件
+
+4. Chrome无法启动？
+   → 确保Chrome浏览器已安装
+   → 程序会自动下载匹配的ChromeDriver
+
+七、文档说明
+-----------
+
+- README.md           - 项目介绍
+- QUICKSTART.md       - 快速开始
+- USAGE_GUIDE.md      - 详细使用指南
+- PROJECT_STRUCTURE.md - 项目结构说明
+
+八、技术支持
+-----------
+
+如遇问题，请查看USAGE_GUIDE.md的故障排除部分。
+
+注意：请遵守目标网站的使用条款，合理使用本工具。
